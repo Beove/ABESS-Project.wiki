@@ -1,1 +1,5 @@
-
+1. [Begench Ovezov - teamleader, coder.](https://github.com/Begench2506) 
+2. [Kimsanbayev Sunnatullo - designer, coder.](https://github.com/Sunnat2110)
+3. [Amir Attasauv - tester, coder.](https://github.com/yaman4ik)
+4. [Eduard Gogichaev - tester, coder.](https://github.com/sAX1E)
+5. [Suleyman Gulamzhanov - designer, coder.](https://github.com/trinnixx)
