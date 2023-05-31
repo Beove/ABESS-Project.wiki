@@ -1,0 +1,1 @@
+![Class diagram](https://github.com/Begench2506/ABESS-Project/blob/work_files/diagram.png)
